@@ -6,6 +6,7 @@
 
 [![Paper (EN)](https://img.shields.io/badge/paper-PDF-b31b1b.svg)](paper/preprint_en.pdf)
 [![Paper (ES)](https://img.shields.io/badge/art%C3%ADculo-PDF%20(ES)-b31b1b.svg)](paper/preprint_es.pdf)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24713988.svg)](https://doi.org/10.5281/zenodo.24713988)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776ab.svg)
 ![CPU only](https://img.shields.io/badge/hardware-CPU%20only-success.svg)
@@ -110,6 +111,7 @@ These are proofs of concept on one 15M-parameter model. The graft adds weights b
   author = {Vetere, Roberto},
   year   = {2026},
   note   = {Preprint},
+  doi    = {10.5281/zenodo.24713988},
   url    = {https://github.com/RobertoVetere/handwritten-weights}
 }
 ```

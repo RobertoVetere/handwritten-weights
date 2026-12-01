@@ -4,6 +4,7 @@
 
 **Escribir capacidades nuevas a mano en un modelo de lenguaje preentrenado: sin gradientes y sin datos de entrenamiento.**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24713988.svg)](https://doi.org/10.5281/zenodo.24713988)
 [![Artículo (ES)](https://img.shields.io/badge/art%C3%ADculo-PDF%20(ES)-b31b1b.svg)](paper/preprint_es.pdf)
 [![Paper (EN)](https://img.shields.io/badge/paper-PDF-b31b1b.svg)](paper/preprint_en.pdf)
 [![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-blue.svg)](LICENSE)
@@ -110,6 +111,7 @@ Son pruebas de concepto sobre un único modelo de 15M de parámetros. El injerto
   author = {Vetere, Roberto},
   year   = {2026},
   note   = {Preprint},
+  doi    = {10.5281/zenodo.24713988},
   url    = {https://github.com/RobertoVetere/handwritten-weights}
 }
 ```

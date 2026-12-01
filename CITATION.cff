@@ -6,6 +6,7 @@ authors:
   - family-names: Vetere
     given-names: Roberto
 date-released: 2026-11-05
+doi: 10.5281/zenodo.24713988
 license: MIT
 repository-code: "https://github.com/RobertoVetere/handwritten-weights"
 keywords: [weight-space programming, mechanistic interpretability, model editing, transformers, llama2.c]
