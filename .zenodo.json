@@ -1,0 +1,25 @@
+{
+  "upload_type": "software",
+  "title": "Handwritten Weights: Writing New Capabilities into a Pretrained Language Model by Hand",
+  "creators": [
+    {
+      "name": "Vetere, Roberto"
+    }
+  ],
+  "description": "<p>Code, results and preprint showing that an LLM, reasoning about what each part of a network should compute, can write weights by hand that give stories15M (a 15M-parameter Llama-2 model trained on children's stories) capabilities it never had, with no gradients and no training data: a grafted 7-layer circuit takes the GPT-3 arithmetic benchmark from 0% to 100% while leaving every other output unchanged, and in-weight surgery teaches unseen country capitals (0% to 91%) and single-digit addition (12% to 52%).</p><p>Code and results first made public on GitHub on 5 November 2026 (repository created 2026-11-05T19:24:25Z; commit 1336744).</p><p>All weights were designed and written by Claude (Anthropic) under the direction of the author.</p>",
+  "license": "MIT",
+  "keywords": [
+    "weight-space programming",
+    "mechanistic interpretability",
+    "model editing",
+    "transformers",
+    "llama2.c"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/RobertoVetere/handwritten-weights",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
